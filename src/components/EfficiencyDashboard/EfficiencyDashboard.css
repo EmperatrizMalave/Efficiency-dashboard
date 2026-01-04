@@ -1,0 +1,65 @@
+.dashboard-wrapper {
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    max-width: 850px;
+    margin: 40px auto;
+    font-family: 'Inter', sans-serif;
+}
+
+.dashboard-title {
+    color: #1e293b; 
+    margin-bottom: 30px; 
+    text-align: center; 
+    font-size: 2rem; }
+
+.metrics-grid {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+    justify-content: center; }
+
+.metric-card {
+    flex: 1;
+    padding: 30px;
+    border-radius: 20px;
+    background: #f8fafc;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.metric-card:hover { 
+    transform: translateY(-5px); }
+
+.metric-card.highlight {
+    background: #2563eb; 
+    color: white; }
+
+.count-number { 
+    font-size: 3rem;
+    font-weight: 800;
+    color: #2563eb;
+    display: block; 
+}
+.metric-card.highlight .count-number {
+    color: white; 
+}
+
+.metric-label {
+    font-weight: 600;
+    font-size: 1rem; margin-top: 10px;
+    opacity: 0.9;
+}
+
+.chart-section {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 20px; 
+}
+.chart-title {
+    color: #1e293b;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-align: center; 
+}

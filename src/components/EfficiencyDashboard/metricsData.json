@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "hoursSaved": 200,
+    "xmlCount": 5000,
+    "hoursLabel": "Horas Automatizadas",
+    "xmlLabel": "XML Procesados"
+  },
+  "monthlyStats": [
+    { "name": "Ene", "ahorro": 40 },
+    { "name": "Feb", "ahorro": 85 },
+    { "name": "Mar", "ahorro": 140 },
+    { "name": "Abr", "ahorro": 210 }
+  ]
+}
